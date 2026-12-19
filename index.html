@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef1f1">
+  <meta name="robots" content="noindex">
+  <title>RecoverPath — The first 30 days home</title>
+  <meta name="description" content="Explore the RecoverPath research chest band and a simulated case about how care teams could prioritize follow-up after discharge.">
+  <link rel="icon" type="image/svg+xml" href="home/mark.svg">
+  <link rel="preload" as="font" href="home/fonts/geist-latin-wght-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="home/fonts/newsreader-latin-400-italic.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="home/opening.css">
+  <script src="home/opening.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="add" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+      <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5-10-5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+      <symbol id="pulse" viewBox="0 0 44 22"><path d="M1 12h9l3-5 4 10 5-15 5 18 4-11 3 3h9"/></symbol>
+      <symbol id="laurel" viewBox="0 0 22 44">
+        <path d="M21 41Q-5 28 13 6" fill="none" stroke="currentColor" stroke-width="1"/>
+        <path d="M11 9Q11 4 18 2Q16 7 11 9M8 15Q4 11 9 6Q10 11 8 15M8 16Q9 10 15 9Q14 14 8 16M6 22Q1 20 2 13Q6 16 6 22M6 23Q6 17 12 15Q11 20 6 23M8 29Q2 28 1 22Q6 24 8 29M9 30Q6 25 11 21Q12 27 9 30M13 35Q6 36 4 30Q10 31 13 35M14 35Q10 32 13 27Q16 31 14 35M20 40Q13 43 9 37Q15 37 20 40M20 40Q16 37 17 33Q21 35 20 40"/>
+      </symbol>
+    </defs>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <div class="studio">
+    <header class="wrap mast">
+      <a class="brand" href="#top" aria-label="RecoverPath home"><img src="home/mark.svg" width="40" height="40" alt="">RecoverPath</a>
+      <nav id="menu" aria-label="Main">
+        <button data-dialog="band">The band</button>
+        <a href="#case">Case demo</a>
+        <button data-dialog="research">Research</button>
+      </nav>
+      <a class="pill contact" href="mailto:aadi.jain162@gmail.com?subject=RecoverPath%20pilot" data-dialog="pilot">Discuss a pilot <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="headline">
+        <div class="intro">
+          <p class="mono kicker"><svg class="pulse icon" aria-hidden="true"><use href="#pulse"/></svg> Research prototype</p>
+          <h1 id="headline">Who needs<br>a call <em>today?</em></h1>
+          <p class="dek">Pulse, motion and breath sounds from one chest band could help care teams prioritize calls in the first 30&nbsp;days after discharge.</p>
+          <div class="actions">
+            <a class="pill primary" href="#case">Explore a simulated case <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button class="plain" data-dialog="band"><svg class="icon" aria-hidden="true"><use href="#layers"/></svg>Inside the band</button>
+          </div>
+        </div>
+
+        <div class="viewer" role="group" aria-label="Product design renders" aria-roledescription="carousel">
+          <div class="stage">
+            <div class="instrument" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <div class="float" data-view="0">
+              <img class="render" src="home/band.webp" srcset="home/band-sm.webp 900w, home/band.webp 1800w" sizes="(max-width: 760px) 100vw, 61vw" width="1800" height="1404" fetchpriority="high" alt="Black woven chest band with a rectangular graphite module and an adjustable strap">
+              <img class="render" src="home/module.webp" alt="Detachable graphite module with the RecoverPath mark and a port on its top edge" width="1800" height="1404" fetchpriority="low" hidden>
+              <img class="render" src="home/sensors.webp" alt="Skin-facing side of the module with round sensor windows between two copper contacts" width="1800" height="1404" fetchpriority="low" hidden>
+              <button class="hotspot" aria-label="Explore the band’s sensors" data-dialog="band">
+                <svg class="icon" aria-hidden="true"><use href="#add"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="viewer-bar">
+            <div class="caption" aria-live="polite" aria-atomic="true">
+              <span class="counter mono"><b id="view-index">01</b><span></span>03</span>
+              <span id="view-name">Chest band</span><span class="type">Design render</span>
+            </div>
+            <div class="arrows">
+              <button class="round" id="previous" aria-label="Previous view"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg></button>
+              <button class="round" id="next" aria-label="Next view"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <button class="award" data-dialog="research">
+          <svg class="wreath" aria-hidden="true" viewBox="0 0 44 44">
+            <use href="#laurel" width="22" height="44"/>
+            <use href="#laurel" width="22" height="44" transform="translate(44 0) scale(-1 1)"/>
+            <path d="m22 11 1.9 6 6.1.1-4.9 3.7 1.8 6-4.9-3.6-4.9 3.6 1.8-6-4.9-3.7 6.1-.1Z"/>
+          </svg>
+          <span>Gold CREST Award <small>British Science Association</small></span>
+        </button>
+      </section>
+
+      <section id="case" class="case" aria-labelledby="case-title">
+        <div class="wrap demo">
+          <div class="story">
+            <p class="mono kicker"><span class="light"></span>Simulated case <span class="slash">/</span> Week 01</p>
+            <h2 id="case-title">Same pulse.<br>Different <em>story.</em></h2>
+            <p class="dek">One person, seven days at home. On two days their pulse reaches 96 bpm. Would you make the same call both times?</p>
+            <div class="days" role="group" aria-label="Select a day after discharge">
+              <button aria-pressed="false" data-day="1">Day 1</button>
+              <button aria-pressed="true" data-day="4">Day 4</button>
+              <button aria-pressed="false" data-day="7">Day 7</button>
+            </div>
+          </div>
+          <div class="readout" role="group" aria-label="Simulated readings" aria-live="polite" aria-atomic="true">
+            <div class="stamp mono">
+              <span id="stamp">Day 04 &nbsp;/&nbsp; Walking</span>
+              <span>Fictional data</span>
+            </div>
+            <dl class="signals">
+              <div><dt>Pulse</dt><dd><svg aria-hidden="true" viewBox="0 0 360 80" preserveAspectRatio="none"><path id="heart"/></svg><span><strong id="bpm">96</strong> bpm</span></dd></div>
+              <div><dt>Motion</dt><dd><svg aria-hidden="true" viewBox="0 0 360 80" preserveAspectRatio="none"><path id="motion"/></svg><span id="activity">Walking</span></dd></div>
+              <div><dt>Breath sounds</dt><dd><svg aria-hidden="true" viewBox="0 0 360 80" preserveAspectRatio="none"><path id="breath"/></svg><span id="audio">Obscured</span></dd></div>
+            </dl>
+            <div class="interpretation">
+              <h3 id="insight">The pulse rose during a walk.</h3>
+              <p id="context">Movement masks the breathing sounds. How quickly did the pulse settle after the walk?</p>
+            </div>
+          </div>
+          <button class="advance plain" id="compare"><span>Compare with day 7</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <noscript><p>On day 1, resting pulse was 74 bpm. By day 7, it was 96 bpm at rest with clear audio. A care team could ask what changed since discharge.</p></noscript>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap foot"><a href="mailto:aadi.jain162@gmail.com?subject=RecoverPath%20pilot" data-dialog="pilot">Discuss a pilot <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+  </footer>
+
+  <dialog id="band" aria-labelledby="band-title">
+    <button class="round close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#add"/></svg></button>
+    <div class="cutaway"><img loading="lazy" src="home/sensors.webp" alt="Design render of two contacts and sensor windows on the back of the module" width="1800" height="1404"><span class="mono">Design render</span></div>
+    <div class="sheet">
+      <p class="kicker mono">Research prototype</p>
+      <h2 id="band-title">Inside the <em>band.</em></h2>
+      <p>We’re studying how three signals from a chest band could help a care team interpret a change at home.</p>
+      <dl class="features">
+        <div><dt>Pulse</dt><dd>An optical sensor tracks changes in blood flow with each heartbeat.</dd></div>
+        <div><dt>Motion</dt><dd>An inertial sensor helps distinguish movement from rest.</dd></div>
+        <div><dt>Breath sounds</dt><dd>A microphone picks up breathing sounds. Movement can interfere with the recording.</dd></div>
+      </dl>
+      <a href="#case" class="pill primary">Explore a simulated case <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </dialog>
+  <dialog id="research" aria-labelledby="research-title">
+    <button class="round close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#add"/></svg></button>
+    <div class="sheet">
+      <p class="kicker mono"><svg class="pulse icon" aria-hidden="true"><use href="#pulse"/></svg>Research</p>
+      <h2 id="research-title">What we <em>know.</em></h2>
+      <h3>Hardware prototype</h3>
+      <p>RecoverPath received a Gold CREST Award from the British Science Association. The chest band is a research prototype. Its clinical usefulness is still an open question.</p>
+      <h3>Separate modeling experiment</h3>
+      <p>We tested a model of 30-day readmission risk on 12,000 primarily synthetic 24-hour windows. At the tested threshold, false positives outnumbered true positives. These results don’t establish performance in patients.</p>
+      <a class="source" href="https://github.com/aadi-jain2/recband/blob/b98858a74ad0097f22085303d2085ff1bf4543d5/results/metrics.json" target="_blank" rel="noopener noreferrer">Inspect model results on GitHub <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <h3>Next study</h3>
+      <p>How often can the band capture usable signals at home? Would the extra context change which calls a care team makes first?</p>
+      <button class="pill primary" data-dialog="pilot">Discuss a pilot <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+  <dialog id="pilot" aria-labelledby="pilot-title">
+    <button class="round close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#add"/></svg></button>
+    <div class="sheet">
+      <p class="kicker mono"><svg class="pulse icon" aria-hidden="true"><use href="#pulse"/></svg>Get in touch</p>
+      <h2 id="pilot-title">Discuss a <em>pilot.</em></h2>
+      <p>How does your team decide who to call after discharge? Reach out to Aaditya Jain to explore a feasibility study or request a founder walkthrough.</p>
+      <div class="address">
+        <a href="mailto:aadi.jain162@gmail.com?subject=RecoverPath%20pilot">aadi.jain162@gmail.com</a>
+        <button class="round" id="copy" aria-label="Copy email address"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect width="12" height="14" x="8" y="7" rx="2"/><path d="M15 4V3H4v13h1"/></svg></button>
+      </div>
+      <p class="note" role="status" id="status">Please leave patient details out of your message.</p>
+      <a class="pill primary" href="mailto:aadi.jain162@gmail.com?subject=RecoverPath%20pilot">Email Aaditya <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </dialog>
+</body>
+</html>
